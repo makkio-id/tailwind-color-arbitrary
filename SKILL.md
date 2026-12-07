@@ -1,6 +1,9 @@
 ---
 name: tailwind-color-arbitrary
 description: Replace Tailwind CSS color-token classes with equivalent literal arbitrary-value classes, verify UI appearance, and remove unused color tokens only after explicit user approval.
+
+metadata:
+  author: AhmadIkbalDjaya
 ---
 
 # Tailwind Color Arbitrary
